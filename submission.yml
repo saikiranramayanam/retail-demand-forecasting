@@ -1,0 +1,28 @@
+name: retail-demand-forecasting
+
+python_version: "3.10"
+
+description: >
+  End-to-end retail demand forecasting and inventory optimization system
+  using LightGBM, probabilistic forecasting, and EOQ-based replenishment logic.
+
+structure:
+  entry_point: src/main.py
+  dashboard: dashboard/app.py
+  outputs_folder: outputs/
+
+dependencies:
+  - pandas
+  - numpy
+  - lightgbm
+  - scikit-learn
+  - streamlit
+  - plotly
+
+run_pipeline:
+  command: python -m src.main
+  description: Executes the full forecasting + inventory optimization pipeline.
+
+run_dashboard:
+  command: streamlit run dashboard/app.py
+  description: Launches the interactive forecasting dashboard.
