@@ -263,4 +263,4 @@ streamlit run dashboard/app.py
 
 - It provides a scalable and production-ready framework for retail demand planning.
 ---
-#### Author - Pavan Teja
+#### Author - Sai Kiran
